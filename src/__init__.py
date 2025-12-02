@@ -1,0 +1,1 @@
+# PyDupe - Duplicate File Finder
